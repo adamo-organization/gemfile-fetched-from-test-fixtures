@@ -1,0 +1,10 @@
+source 'https://rubygems.org'
+source 'https://gems.example.internal' do
+  gem 'internal-utils'
+end
+
+gem 'rake'
+gem 'rspec'
+gem 'rails', git: 'https://github.com/rails/rails.git', branch: 'main'
+gem 'private-lib', git: 'git@github.com:example/private-lib.git', ref: 'v1.2.3'
+gem 'my-local-gem', path: '../my-local-gem'

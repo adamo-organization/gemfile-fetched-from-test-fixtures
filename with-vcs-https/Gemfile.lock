@@ -1,0 +1,21 @@
+GIT
+  remote: https://github.com/rails/rails.git
+  revision: a1b2c3d4e5f6789012345678901234567890abcd
+  branch: main
+  specs:
+    rails (8.0.0)
+
+GEM
+  remote: https://rubygems.org/
+  specs:
+    rake (13.0.6)
+
+PLATFORMS
+  ruby
+
+DEPENDENCIES
+  rails!
+  rake
+
+BUNDLED WITH
+   2.4.10

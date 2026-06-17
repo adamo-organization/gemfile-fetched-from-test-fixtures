@@ -1,0 +1,13 @@
+GEM
+  remote: https://gems.example.internal/
+  specs:
+    internal-utils (1.0.0)
+
+PLATFORMS
+  ruby
+
+DEPENDENCIES
+  internal-utils
+
+BUNDLED WITH
+   2.4.10

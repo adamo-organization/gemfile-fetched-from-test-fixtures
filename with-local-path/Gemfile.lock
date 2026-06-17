@@ -1,0 +1,13 @@
+PATH
+  remote: ../my-local-gem
+  specs:
+    my-local-gem (0.1.0)
+
+PLATFORMS
+  ruby
+
+DEPENDENCIES
+  my-local-gem!
+
+BUNDLED WITH
+   2.4.10

@@ -1,0 +1,15 @@
+GIT
+  remote: git@github.com:example/private-lib.git
+  revision: 1234567890abcdef1234567890abcdef12345678
+  ref: v1.2.3
+  specs:
+    private-lib (1.2.3)
+
+PLATFORMS
+  ruby
+
+DEPENDENCIES
+  private-lib!
+
+BUNDLED WITH
+   2.4.10
